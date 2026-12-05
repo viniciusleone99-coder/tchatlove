@@ -8,6 +8,8 @@
 :root{--paper:#faf6ef;--white:#fffcf7;--ink:#27182a;--muted:#615365;--berry:#672744;--pink:#fae1e7;--rule:#e0d4db;--dark:#281d2d;--radius:1.25rem}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}a{color:inherit}button,summary,a{-webkit-tap-highlight-color:transparent}:focus-visible{outline:3px solid #a84a68;outline-offset:4px}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;line-height:1.06;font-weight:normal;letter-spacing:-.04em}h1{font-size:clamp(2.6rem,6vw,5.3rem);max-width:12ch}h2{font-size:clamp(2.05rem,4vw,3.55rem);max-width:23ch}h3{line-height:1.28;font-size:1.14rem}p{max-width:62ch}.wrap{width:min(72rem,calc(100% - 3rem));margin:auto}.eyebrow,.logo,.stepNo{font-size:.75rem;letter-spacing:.13em;text-transform:uppercase;font-weight:800}.eyebrow{color:var(--berry)}.stack>*+*{margin-top:.95rem}.nav{display:flex;justify-content:space-between;align-items:center;gap:.8rem;border-bottom:1px solid var(--rule);padding:1rem 0}.wordmark{font:700 1.18rem Georgia,serif}.nav a{min-height:44px;display:inline-flex;align-items:center;font-size:.9rem;text-underline-offset:4px}.hero{display:grid;grid-template-columns:1.06fr 1fr;align-items:center;gap:clamp(2rem,6vw,5rem);padding:clamp(2.4rem,8vw,6rem) 0}.lede{font-size:1.12rem;color:var(--muted)}.action{display:inline-flex;align-items:center;justify-content:center;gap:.65rem;min-height:48px;border-radius:.7rem;padding:.75rem 1.15rem;text-decoration:none;font-weight:750;color:white;background:var(--berry)}.action:hover{background:#502038}.hint{font-size:.88rem;color:var(--muted)}.actions{display:flex;gap:.85rem;align-items:center;flex-wrap:wrap}.textlink{min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}.stage{padding:clamp(1.1rem,4vw,2rem);border:1px solid #efbfc9;background:var(--pink);border-radius:calc(var(--radius) + .35rem)}.stage-head{display:flex;align-items:center;justify-content:space-between;gap:.55rem;padding-bottom:.7rem;border-bottom:1px solid #e3b9c2}.chip{border:1px solid #bd8697;border-radius:999px;padding:.16rem .65rem;font-size:.78rem}.bubble{width:fit-content;max-width:100%;background:var(--white);padding:.62rem .86rem;border-radius:.85rem;margin:.65rem 0;overflow-wrap:anywhere}.reply{background:var(--dark);color:white;margin-left:auto}.stage details{margin:.45rem 0}.stage summary{font-weight:700;padding:.5rem 0;cursor:pointer}.section{padding:clamp(2rem,6vw,4rem) 0;border-top:1px solid var(--rule)}.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin-top:1.5rem}.tile{background:var(--white);border:1px solid var(--rule);padding:1.2rem;border-radius:var(--radius)}.tile p{margin-top:.45rem;color:var(--muted)}.stepNo{display:block;color:var(--berry);margin-bottom:.45rem}.band{background:var(--dark);color:#fff8f9;border-radius:var(--radius);padding:clamp(1.3rem,4vw,2.3rem);display:flex;justify-content:space-between;align-items:center;gap:1.15rem}.band p{color:#f3dfe9}.band .action{background:#ffcfdf;color:#351427;flex:none}.band .action:hover{background:#ffdfea}.faq{max-width:52rem;margin-top:1rem}.faq details{border-bottom:1px solid var(--rule);padding:.52rem 0}.faq summary{display:list-item;font-weight:750;cursor:pointer;padding:.52rem 0}.faq details p{padding:0 0 .65rem;color:var(--muted)}.offer{background:var(--white);max-width:50rem;padding:clamp(1.2rem,4vw,2.25rem);border:1px solid var(--rule);border-radius:var(--radius)}.notice{background:#f8e9f0;padding:.85rem 1rem;border-left:3px solid var(--berry)}#demo,#commande{scroll-margin-top:1.2rem}footer{border-top:1px solid var(--rule);padding:1.5rem 0;color:var(--muted)}@media(max-width:740px){.hero,.flow{grid-template-columns:1fr}.band{align-items:flex-start;flex-direction:column}.wrap{width:calc(100% - 2rem)}}@media(max-width:420px){.actions{display:grid;gap:.3rem}.action{width:100%}.nav a{font-size:.82rem}.stage-head{align-items:flex-start}}
 .demo-video{display:block;width:min(100%,52rem);height:auto;aspect-ratio:960/592;background:#faf5ef;border:1px solid var(--rule);border-radius:var(--radius)}#video{scroll-margin-top:1.2rem}.video-frame{width:min(100%,52rem);background:var(--white);overflow:hidden;border:1px solid var(--rule);border-radius:var(--radius);aspect-ratio:960/592}.video-frame vturb-smartplayer{display:block;width:100%;margin:0 auto}.video-tools summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px}.video-tools video{max-width:52rem;margin-top:.65rem}.offer-list{margin:.9rem 0;padding-left:1.35rem}.offer-list li+li{margin-top:.35rem}
 .decline-primary{border:0;padding:0;background:none;color:var(--berry);font:inherit;cursor:pointer;text-decoration:underline}.decline-primary[hidden]{display:none}#downsell-dialog{inline-size:min(34rem,calc(100% - 2rem));max-block-size:calc(100% - 2rem);overflow:auto;border:1px solid var(--rule);border-radius:var(--radius);background:var(--white);color:var(--ink);padding:clamp(1.1rem,5vw,2rem)}#downsell-dialog::backdrop{background:rgba(26,14,25,.66)}#downsell-dialog h2{max-width:16ch}#downsell-dialog .action{border:0;cursor:pointer}
+#pitch-controls[hidden],#pitch-video[hidden],#pitch-wait[hidden],#downsell-checkout[hidden]{display:none}
+.deal-badge{display:inline-block;padding:.36rem .72rem;border-radius:999px;background:#672744;color:#fff;font-weight:800}.deal-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:.4rem .75rem;color:var(--berry)}.deal-price strong{font-size:clamp(2.65rem,9vw,4.4rem);line-height:1}.deal-price span{color:var(--muted);font-weight:650}
 </style></head>
 <body>
 <header class="wrap nav"><span class="wordmark">Tchat Love</span><a href="#demo">Voir un exemple</a></header>
@@ -21,7 +23,7 @@
 <details><summary>Voir deux autres formulations</summary><p class="bubble"><strong>Plus directe :</strong> « Oui, jeudi vers 18 h ? »</p><p class="bubble"><strong>Plus chaleureuse :</strong> « Ça me ferait plaisir ! Quel jour t’arrangerait ? »</p></details>
 <p class="hint">Trois façons de répondre. À vous de choisir les mots qui correspondent à votre intention.</p></div>
 </section>
-<section class="section" id="video" aria-labelledby="video-title"><div class="stack"><p class="eyebrow">Démonstration · 41 secondes</p><h2 id="video-title">Un message, trois tons.</h2><p class="lede">Regardez comment une même idée change selon vos mots. La vidéo se comprend sans son.</p><div class="video-frame"><vturb-smartplayer id="vid-6b148fde6eee23a21da352bb" aria-label="Démonstration Tchat Love"></vturb-smartplayer></div><script async src="https://scripts.converteai.net/c042ea0d-e366-417f-b903-726dc83989c3/players/6b148fde6eee23a21da352bb/v4/player.js"></script><details class="video-tools"><summary>Utiliser le lecteur de secours</summary><video class="demo-video" controls playsinline preload="none" poster="https://tchat-love-previa-vendas.vercel.app/tchat-love-demo.jpg" aria-label="Démonstration illustrée : un message, trois façons de répondre"><source src="https://tchat-love-previa-vendas.vercel.app/tchat-love-vsl-fr.mp4" type="video/mp4">Vous pouvez lire <a href="#demo">l’exemple illustré</a>.</video></details><p class="hint"><a href="#demo">Lire la démonstration en texte</a></p></div></section>
+<section class="section" id="video" aria-labelledby="video-title"><div class="stack"><p class="eyebrow">Démonstration · 41 secondes</p><h2 id="video-title">Un message, trois tons.</h2><p class="lede">Regardez comment une même idée change selon vos mots. La vidéo se comprend sans son.</p><div class="video-frame"><vturb-smartplayer id="vid-6b148fde6eee23a21da352bb" aria-label="Démonstration Tchat Love"></vturb-smartplayer></div><script async src="https://scripts.converteai.net/c042ea0d-e366-417f-b903-726dc83989c3/players/6b148fde6eee23a21da352bb/v4/player.js"></script><details class="video-tools"><summary>Utiliser le lecteur de secours</summary><video class="demo-video" controls playsinline preload="none" poster="https://tchat-love-previa-vendas.vercel.app/tchat-love-demo.jpg" aria-label="Démonstration illustrée : un message, trois façons de répondre"><source src="https://tchat-love-previa-vendas.vercel.app/tchat-love-vsl-fr.mp4" type="video/mp4">Vous pouvez lire <a href="#demo">l’exemple illustré</a>.</video></details><p class="hint"><a href="#demo">Lire la démonstration en texte</a></p><div id="pitch-video" class="notice stack" hidden><p>Découvrez l’accès au Club à 67 €.</p><a class="action" href="#commande" id="pitch-video-button">Voir l’offre à 67 €</a></div></div></section>
 <section class="section" aria-labelledby="exercices"><p class="eyebrow">Ce que vous allez pratiquer</p><h2 id="exercices">Des situations du quotidien.</h2>
 <div class="flow"><article class="tile"><span class="stepNo">01 · Ouvrir</span><h3>Démarrer un échange</h3><p>Rebondir sur un détail et poser une question simple, sans réciter une phrase toute faite.</p></article><article class="tile"><span class="stepNo">02 · Reformuler</span><h3>Trouver le ton juste</h3><p>Comparer plusieurs réponses et modifier celle qui vous correspond le mieux.</p></article><article class="tile"><span class="stepNo">03 · Clarifier</span><h3>Exprimer une intention</h3><p>Proposer une idée, dire non ou poser une limite sans mettre de pression.</p></article></div></section>
 <section class="section" aria-label="Découvrir Tchat Love"><div class="band"><div class="stack"><h2>Plus d’idées. Pas de formule magique.</h2><p>Le but n’est pas de garantir une réponse. C’est de s’exprimer d’une façon qui vous ressemble.</p></div><a class="action" data-offer-cta="middle" href="#commande">Voir l’offre <span aria-hidden="true">→</span></a></div></section>
@@ -32,50 +34,80 @@
 <details><summary>Est-ce que je peux pratiquer à mon rythme ?</summary><p>Les exemples proposent des pistes à choisir et à adapter selon les situations qui vous intéressent.</p></details>
 </div></section>
 <section class="section" aria-labelledby="pret"><div class="stack"><p class="eyebrow">Tchat Love</p><h2 id="pret">À vous de trouver le ton qui vous ressemble.</h2><a class="action" data-offer-cta="bottom" href="#commande">Voir l’offre <span aria-hidden="true">→</span></a></div></section>
-<section class="section" id="commande" aria-labelledby="offre"><div class="offer stack"><p class="eyebrow">Tchat Love Club · Offre « La Phrase de 7 Mots »</p><h2 id="offre">L’accès au Club</h2><ul class="offer-list"><li>Une bibliothèque de messages à adapter.</li><li>Deux programmes interactifs pour vous entraîner à votre rythme.</li><li>Le Décodeur IA est une option distincte. Aucun achat supplémentaire n’est nécessaire pour accéder au Club.</li></ul><p class="notice" id="offer-status">Abonnement prévu à 67 € par mois. Les inscriptions ne sont pas encore ouvertes et aucun paiement n’est possible depuis cette page.</p><p class="hint" id="offer-terms" hidden></p><button type="button" class="textlink decline-primary" id="decline-primary" hidden>Non merci pour l’offre à 67 € par mois</button></div></section>
+<section class="section" id="commande" aria-labelledby="offre"><div class="offer stack"><p class="eyebrow">Tchat Love Club · Offre « La Phrase de 7 Mots »</p><h2 id="offre">L’accès au Club</h2><ul class="offer-list"><li>Une bibliothèque de messages à adapter.</li><li>Deux programmes interactifs pour vous entraîner à votre rythme.</li><li>Le Décodeur IA est une option distincte. Aucun achat supplémentaire n’est nécessaire pour accéder au Club.</li></ul><p class="notice" id="pitch-wait">L’offre s’affiche à la fin de la démonstration. <a href="#video">Revenir à la vidéo</a></p><div class="stack" id="pitch-controls" hidden>
+<p class="notice" id="offer-status">Offre principale : 67 €. Ceci est un aperçu, sans paiement.</p><p class="hint" id="offer-terms" hidden></p>
+<button type="button" class="textlink decline-primary" id="decline-primary">Non merci pour l’offre à 67 €</button></div></div></section>
 <dialog id="downsell-dialog" aria-labelledby="downsell-title" aria-describedby="downsell-desc">
-<div class="stack"><p class="eyebrow">Offre alternative</p><h2 id="downsell-title">Une autre offre à 23 €</h2>
-<p id="downsell-desc">Aperçu uniquement. Le contenu et les conditions de cette offre seront précisés avant l’ouverture. Aucun paiement n’est possible ici.</p>
+<div class="stack"><p class="eyebrow">Offre alternative · Tchat Love Club</p><h2 id="downsell-title">Profitez de cette réduction</h2>
+<p class="deal-badge">47,8 % de moins</p><p class="deal-price"><strong>35 €</strong> <span>au lieu de 67 €</span></p>
+<p id="downsell-desc">Le même Club, à un prix plus bas : la bibliothèque et les deux programmes interactifs. Le Décodeur IA reste facultatif.</p><p id="downsell-status" class="hint">Ceci est un aperçu, sans paiement.</p><a hidden id="downsell-checkout" class="action">Choisir l’offre à 35 €</a>
 <form method="dialog" class="actions"><button class="action" type="submit" autofocus>Non merci, fermer</button></form>
 </div></dialog>
 <script>
 (() => {
-  // Keep disabled until the buyer delivery URL, billing disclosures and Premium opt-out are verified.
-  // The buyer access URL belongs in the confirmed-payment delivery flow, not in this public page.
+  // 00:34 corresponds to the offer slide in the current 41-second video.
+  const pitchSeconds = 34;
+  // Leave sales closed until the approved buyer delivery and opt-out have been verified.
   const offer = Object.freeze({
     published: false,
     checkoutUrl: 'https://checkout.kashpay.com/checkout/checkout-1792463426389',
-    billingDisclosureFr: 'Abonnement à 67 € par mois.'
+    downsellUrl: 'https://checkout.kashpay.com/checkout/checkout-1792841973225',
+    billingDisclosureFr: 'Abonnement à 67 € par mois.',
+    downsellDisclosureFr: 'Abonnement à 35 € par mois.'
   });
-  const refuse = document.getElementById('decline-primary');
-  const downsell = document.getElementById('downsell-dialog');
-  // Downsell preview: do not display a non-purchasable offer during live sales.
-  // There is no exit trapping and no timer: only an explicit refusal opens it.
-  if (!offer.published && typeof downsell.showModal === 'function') {
-    refuse.hidden = false;
-    refuse.addEventListener('click', () => { if (!downsell.open) downsell.showModal(); });
-    downsell.addEventListener('close', () => refuse.focus());
-  }
-  if (!offer.published || !offer.billingDisclosureFr.trim()) return;
-  const terms = document.querySelector('#offer-terms');
-  terms.textContent = offer.billingDisclosureFr;
-  terms.hidden = false;
-  document.querySelector('#offer-status').textContent = 'Prix de l’offre : 67 €. Vous allez être redirigé vers KashPay.';
-  for (const button of document.querySelectorAll('[data-offer-cta]')) {
-    const dest = new URL(offer.checkoutUrl);
+  const checkoutUrl = (target) => {
+    const dest = new URL(target);
     const query = new URLSearchParams(location.search);
-    for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id']) {
+    for (const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id']) {
       const value = query.get(key);
-      if (value && !dest.searchParams.has(key)) dest.searchParams.set(key, value);
+      if (value && !dest.searchParams.has(key)) dest.searchParams.set(key,value);
     }
-    const disclosure = document.createElement('span');
-    disclosure.className = 'hint';
-    disclosure.style.display = 'block';
-    disclosure.textContent = offer.billingDisclosureFr;
-    button.after(disclosure);
-    button.href = dest.href;
-    button.textContent = 'Accéder au paiement · 67 €';
+    return dest.href;
+  };
+  const pitch = document.getElementById('pitch-controls');
+  const wait = document.getElementById('pitch-wait');
+  const refuse = document.getElementById('decline-primary');
+  const modal = document.getElementById('downsell-dialog');
+  const mainButtons = document.querySelectorAll('[data-offer-cta]');
+  const downsellButton = document.getElementById('downsell-checkout');
+  let shown = false;
+  function showOffer(time) {
+    if (shown || !Number.isFinite(time) || time < pitchSeconds) return;
+    shown = true;
+    pitch.hidden = false;
+    document.getElementById('pitch-video').hidden = false;
+    wait.hidden = true;
+    if (!offer.published) return;
+    document.getElementById('offer-status').textContent = 'L’accès à Tchat Love Club.';
+    const terms = document.getElementById('offer-terms');
+    terms.textContent = offer.billingDisclosureFr;
+    terms.hidden = false;
+    document.getElementById('downsell-status').textContent = offer.downsellDisclosureFr;
+    downsellButton.href = checkoutUrl(offer.downsellUrl);
+    downsellButton.hidden = false;
+    const pitchButton = document.getElementById('pitch-video-button');
+    pitchButton.href = checkoutUrl(offer.checkoutUrl);
+    pitchButton.textContent = 'Accéder au paiement · 67 €';
+    pitchButton.parentElement.querySelector('p').textContent = offer.billingDisclosureFr;
+    for (const button of mainButtons) {
+      const disclosure = document.createElement('span');
+      disclosure.className = 'hint';
+      disclosure.textContent = offer.billingDisclosureFr;
+      button.after(disclosure);
+      button.href = checkoutUrl(offer.checkoutUrl);
+      button.textContent = 'Accéder au paiement · 67 €';
+    }
   }
+  const player = document.querySelector('vturb-smartplayer');
+  player.addEventListener('video:timeupdate', e => showOffer(e.detail?.time));
+  player.addEventListener('video:ended', () => showOffer(pitchSeconds));
+  const backup = document.querySelector('video.demo-video');
+  backup.addEventListener('timeupdate', () => showOffer(backup.currentTime));
+  backup.addEventListener('ended', () => showOffer(backup.currentTime));
+  refuse.addEventListener('click', () => {
+    if (shown && !modal.open && typeof modal.showModal === 'function') modal.showModal();
+  });
+  modal.addEventListener('close', () => refuse.focus());
 })();
 </script>
 </main><footer class="wrap"><span class="wordmark">Tchat Love</span> · Communication et relations</footer>
