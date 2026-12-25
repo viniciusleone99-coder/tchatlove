@@ -3,8 +3,8 @@ import { createHash } from 'node:crypto';
 
 const LIMIT = 10;
 const MAX_CHARS = 8000;
-const PRIMARY_TIMEOUT_MS = 15000;
-const FALLBACK_TIMEOUT_MS = 18000;
+const PRIMARY_TIMEOUT_MS = 8000;
+const FALLBACK_TIMEOUT_MS = 12000;
 
 const ALLOWED_TONES = [
   'naturel',
@@ -302,7 +302,7 @@ export default async function handler(req, res) {
 
     const primary =
       process.env.GEMINI_MODEL?.trim() ||
-      'gemini-3.1-flash-lite';
+      'gemini-3.5-flash-lite';
 
     const fallback =
       process.env.GEMINI_FALLBACK_MODEL?.trim() ||
@@ -318,7 +318,7 @@ export default async function handler(req, res) {
     if (
       !result.replies &&
       fallback !== primary &&
-      [404, 408, 500, 502, 503, 504].includes(
+      [400, 404, 408, 429, 500, 502, 503, 504].includes(
         result.error?.status
       )
     ) {
