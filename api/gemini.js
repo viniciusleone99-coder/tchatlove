@@ -19,11 +19,34 @@ function reply(res, status, data) {
   return res.status(status).json(data);
 }
 
+const memoryQuota = new Map();
+
 async function redis(command) {
   const url = process.env.UPSTASH_REDIS_REST_URL;
   const token = process.env.UPSTASH_REDIS_REST_TOKEN;
 
   if (!url || !token) {
+    // Fallback sem Redis: quota aproximada por instância do servidor.
+    // Se UPSTASH_REDIS_REST_URL/TOKEN forem configurados, usa Redis.
+    const [op, key] = command;
+    const now = Date.now();
+    for (const [k, v] of memoryQuota) {
+      if (v.expires < now) memoryQuota.delete(k);
+    }
+    if (op === 'GET') return memoryQuota.get(key)?.count ?? null;
+    if (op === 'INCR') {
+      const entry = memoryQuota.get(key) || { count: 0, expires: now + 172800000 };
+      entry.count += 1;
+      memoryQuota.set(key, entry);
+      return entry.count;
+    }
+    if (op === 'DECR') {
+      const entry = memoryQuota.get(key) || { count: 0, expires: now + 172800000 };
+      entry.count = Math.max(0, entry.count - 1);
+      memoryQuota.set(key, entry);
+      return entry.count;
+    }
+    if (op === 'EXPIRE') return 1;
     throw new Error('REDIS_NOT_CONFIGURED');
   }
 
@@ -199,15 +222,6 @@ export default async function handler(req, res) {
   if (!['GET', 'POST'].includes(req.method)) {
     return reply(res, 405, {
       error: 'Méthode non autorisée.'
-    });
-  }
-
-  if (
-    !process.env.UPSTASH_REDIS_REST_URL ||
-    !process.env.UPSTASH_REDIS_REST_TOKEN
-  ) {
-    return reply(res, 503, {
-      error: 'Stockage du quota non configuré.'
     });
   }
 
